@@ -8,6 +8,8 @@ import time
 import traceback
 
 
+import utils.transport
+import utils.session
 def help():
     exe_name = os.path.basename(sys.argv[0])
     print(f"\nUsage: {exe_name} [Switches] [settings folder path]")
